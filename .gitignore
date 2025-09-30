@@ -20,6 +20,9 @@
 # They also could contain extremely sensitive data
 /[Mm]emoryCaptures/
 
+.vsconfig
+
+
 # Recordings can get excessive in size
 /[Rr]ecordings/
 

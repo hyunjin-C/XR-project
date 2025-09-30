@@ -1,0 +1,1 @@
+{"playerPos":{"x":18.867551803588868,"y":1.0,"z":57.29521942138672},"playerRot":{"x":0.0,"y":352.7000732421875,"z":0.0},"invenArrayNumber":[8,12],"invenItemName":["SubMachineGun1","Rock"],"invenItemNumber":[1,5]}

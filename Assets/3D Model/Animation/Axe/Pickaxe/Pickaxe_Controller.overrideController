@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Pickaxe_Controller
+  m_Controller: {fileID: 9100000, guid: de4f0201c9aef8e489f825a86381972e, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 3696890337287820257, guid: b221bf935186b8c419d7109d8cfbd446, type: 3}
+    m_OverrideClip: {fileID: 3696890337287820257, guid: 140a2f71384568a41acb3d6bf8a34bce, type: 3}
+  - m_OriginalClip: {fileID: 4781951162920444690, guid: b221bf935186b8c419d7109d8cfbd446, type: 3}
+    m_OverrideClip: {fileID: 4781951162920444690, guid: 140a2f71384568a41acb3d6bf8a34bce, type: 3}
+  - m_OriginalClip: {fileID: 5420557643590853660, guid: b221bf935186b8c419d7109d8cfbd446, type: 3}
+    m_OverrideClip: {fileID: 1568538688366966894, guid: 140a2f71384568a41acb3d6bf8a34bce, type: 3}
+  - m_OriginalClip: {fileID: 4594303134292970328, guid: b221bf935186b8c419d7109d8cfbd446, type: 3}
+    m_OverrideClip: {fileID: 4594303134292970328, guid: 140a2f71384568a41acb3d6bf8a34bce, type: 3}
+  - m_OriginalClip: {fileID: -2674958278859614444, guid: b221bf935186b8c419d7109d8cfbd446, type: 3}
+    m_OverrideClip: {fileID: -2674958278859614444, guid: 140a2f71384568a41acb3d6bf8a34bce, type: 3}
+  - m_OriginalClip: {fileID: 1568538688366966894, guid: b221bf935186b8c419d7109d8cfbd446, type: 3}
+    m_OverrideClip: {fileID: -6363362177140661055, guid: 140a2f71384568a41acb3d6bf8a34bce, type: 3}
+  - m_OriginalClip: {fileID: -6363362177140661055, guid: b221bf935186b8c419d7109d8cfbd446, type: 3}
+    m_OverrideClip: {fileID: 5401091116426756364, guid: 140a2f71384568a41acb3d6bf8a34bce, type: 3}
